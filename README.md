@@ -1,3 +1,5 @@
+![aafe-gala-guest-hub banner](docs/banner.png)
+
 # AAFE Gala Guest List Tool: start here
 
 A companion tool for Asian Americans for Equality's annual gala. It sits on top of Give Lively and turns ticket purchases, sponsorship pledges, checks and direct deposits, and comps into one complete, editable guest list. It adds a private sponsor portal where sponsors name their guests, a staff workspace, badge exports, and gala-night check-in on iPads.
